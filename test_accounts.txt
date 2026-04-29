@@ -1,0 +1,35 @@
+--- ONLINE COURSE MANAGEMENT SYSTEM ---
+TEST ACCOUNTS & CREDENTIALS
+=========================================
+
+PASSWORD FOR ALL ACCOUNTS: password123
+
+--- INSTRUCTORS ---
+1. Username: Dr. Alan Turing
+   Email: alan@example.com
+
+2. Username: Ada Lovelace
+   Email: ada@example.com
+
+3. Username: Grace Hopper
+   Email: grace@example.com
+
+4. Username: Linus Torvalds
+   Email: linus@example.com
+
+
+--- STUDENTS ---
+1. Username: Alice Smith
+   Email: alice@example.com
+
+2. Username: Bob Jones
+   Email: bob@example.com
+
+3. Username: Charlie Brown
+   Email: charlie@example.com
+
+4. Username: Diana Prince
+   Email: diana@example.com
+
+5. Username: Evan Wright
+   Email: evan@example.com
